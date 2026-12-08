@@ -1,0 +1,6 @@
+
+> license-tool@1.0.1 build:exe
+> tauri build --bundles none
+
+   Compiling license-tool v1.0.1 (D:\HVIDEO\server_license-tool\src-tauri)
+    Finished `release` profile [optimized] target(s) in 40.32s

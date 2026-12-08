@@ -1,0 +1,13 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+   Compiling license-tool v1.0.1 (D:\HVIDEO\server_license-tool\src-tauri)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 34s
+     Running unittests src\lib.rs (src-tauri\target\debug\deps\license_tool-a4af631477e877ce.exe)
+
+running 1 test
+test player_license::module_tests::optional_modules_are_explicit_and_unknown_or_duplicate_rights_fail ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.03s
+

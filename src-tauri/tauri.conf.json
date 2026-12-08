@@ -1,0 +1,91 @@
+{
+    "build":  {
+                  "beforeDevCommand":  "",
+                  "beforeBuildCommand":  "",
+                  "devPath":  "../public",
+                  "distDir":  "../public",
+                  "withGlobalTauri":  true
+              },
+    "package":  {
+                    "productName":  "HVideo 服务器授权工具",
+                    "version": "1.0.1"
+                },
+    "tauri":  {
+                  "allowlist":  {
+                                    "all":  false,
+                                    "dialog":  {
+                                                   "all":  true
+                                               },
+                                    "fs":  {
+                                               "all":  true,
+                                               "scope":  [
+                                                             "$DOWNLOAD/*",
+                                                             "$DOCUMENT/*",
+                                                             "$DESKTOP/*",
+                                                             "**"
+                                                         ]
+                                           }
+                                },
+                  "bundle":  {
+                                 "active":  true,
+                                 "category":  "Utility",
+                                 "copyright":  "",
+                                 "deb":  {
+                                             "depends":  [
+
+                                                         ]
+                                         },
+                                 "externalBin":  [
+
+                                                 ],
+                                 "icon":  [
+                                              "icons/32x32.png",
+                                              "icons/128x128.png",
+                                              "icons/128x128@2x.png",
+                                              "icons/icon.ico"
+                                          ],
+                                 "identifier":  "com.hvideo.server-license-tool",
+                                 "longDescription":  "为 HVideo 服务器生成与机器码一对一绑定的 Ed25519 离线授权文件。",
+                                 "macOS":  {
+                                               "entitlements":  null,
+                                               "exceptionDomain":  "",
+                                               "frameworks":  [
+
+                                                              ],
+                                               "providerShortName":  null,
+                                               "signingIdentity":  null
+                                           },
+                                 "resources":  [
+
+                                               ],
+                                 "shortDescription":  "HVideo 服务器离线授权文件生成工具",
+                                 "targets":  "all",
+                                 "windows":  {
+                                                 "certificateThumbprint":  null,
+                                                 "digestAlgorithm":  "sha256",
+                                                 "timestampUrl":  "",
+                                                 "wix":  {
+                                                             "language":  {
+                                                                              "zh-CN":  {
+                                                                                            "localePath":  "wix/zh-CN.wxl"
+                                                                                        }
+                                                                          }
+                                                         }
+                                             }
+                             },
+                  "security":  {
+                                   "csp":  null
+                               },
+                  "windows":  [
+                                  {
+                                      "fullscreen":  false,
+                                      "height":  820,
+                                      "resizable":  true,
+                                      "title":  "HVideo 服务器授权工具",
+                                      "width":  1180,
+                                      "minWidth":  920,
+                                      "minHeight":  680
+                                  }
+                              ]
+              }
+}

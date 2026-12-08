@@ -1,0 +1,18 @@
+{
+  "name": "license-tool",
+  "version": "1.0.1",
+  "description": "HVideo server offline license generator",
+  "private": true,
+  "scripts": {
+    "dev": "tauri dev",
+    "tauri": "tauri",
+    "build": "tauri build",
+    "build:nsis": "tauri build --bundles nsis",
+    "build:exe": "tauri build --bundles none"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^1.5.9",
+    "jimp": "^1.6.0",
+    "pngjs": "^7.0.0"
+  }
+}
